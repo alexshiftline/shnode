@@ -1,0 +1,6 @@
+-e .
+fastapi
+uvicorn
+pylint
+pytest
+python-dotenv
